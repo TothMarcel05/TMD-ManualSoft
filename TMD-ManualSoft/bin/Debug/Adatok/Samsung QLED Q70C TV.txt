@@ -1,0 +1,13 @@
+﻿Eszköz: Samsung QLED Q70C TV
+Helyiség: Nappali
+Nyelv: Angol
+
+Leírás és hibajelzések:
+PROBLÉMAMEGOLDÁS:
+Sötét kép: Ellenőrizze az Eco-megoldás beállításait.
+Nincs hang: Ellenőrizze a HDMI kábelt és a kimenetet.
+Villogó LED: Tápellátási hiba vagy szoftveres akadás.
+TIPPEK:
+- Szoftverfrissítés: Beállítások -> Támogatás.
+- Újraindítás: Tartsa nyomva a távirányító bekapcsoló gombját.
+- Tisztítás: Csak száraz mikroszálas kendővel!

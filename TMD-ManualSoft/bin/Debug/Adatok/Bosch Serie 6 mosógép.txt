@@ -1,0 +1,13 @@
+﻿Eszköz: Bosch Serie 6 mosógép
+Helyiség: Fürdőszoba
+Nyelv: Magyar
+
+Leírás és hibajelzések:
+HIBAJELZÉSEK ÉS MEGOLDÁSOK:
+E18: Szivattyú eldugult. Tisztítsa ki a szűrőt!
+E23: Aquastop aktiválódott. Zárja el a csapot!
+F21: Motorhiba. Forduljon szervizhez!
+KARBANTARTÁS:
+- Havonta egyszer 90°C-os tisztítómosás.
+- A dobajtót hagyja nyitva a penész ellen.
+- Ellenőrizze a gumitömítést aprópénz után.

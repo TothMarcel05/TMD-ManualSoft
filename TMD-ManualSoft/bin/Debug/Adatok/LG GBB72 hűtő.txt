@@ -1,0 +1,13 @@
+﻿Eszköz: LG GBB72 hűtő
+Helyiség: Konyha
+Nyelv: Magyar
+
+Leírás és hibajelzések:
+HIBAKERESÉS:
+E FF: Fagyasztó ventilátor hiba.
+E CF: Kondenzátor ventilátor hiba.
+E Od: Kijelző kommunikációs hiba.
+HASZNÁLAT:
+- Smart Diagnosis: LG ThinQ appal beolvasható.
+- A hátfaltól tartson legalább 5 cm távolságot.
+- A No Frost ellenére évi egy portalanítás javasolt.

@@ -1,0 +1,13 @@
+﻿Eszköz: DeLonghi Magnifica S kávéfőző
+Helyiség: Konyha
+Nyelv: Magyar/Német
+
+Leírás és hibajelzések:
+JELZŐFÉNYEK:
+Folyamatos piros 'Tartály': Töltse fel vízzel!
+Villogó piros 'Felkiáltójel': A főzőegység nincs a helyén.
+Villogó 'Gőz': Vízkőmentesítés szükséges!
+KARBANTARTÁS:
+- A főzőegységet hetente öblítse el folyó víz alatt!
+- Csak DeLonghi EcoDecalk folyadékot használjon.
+- Olajos kávészemet ne tegyen a darálóba.

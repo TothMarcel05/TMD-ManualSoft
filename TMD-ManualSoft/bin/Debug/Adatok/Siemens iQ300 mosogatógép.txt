@@ -1,0 +1,13 @@
+﻿Eszköz: Siemens iQ300 mosogatógép
+Helyiség: Konyha
+Nyelv: Német
+
+Leírás és hibajelzések:
+HIBAKÓDOK:
+E15: Víz került az alsó tálcába (szivárgás).
+E22: A szűrő eldugult vagy a szivattyúfedél laza.
+E24: Ürítési hiba (megtört leeresztő tömlő).
+TIPPEK:
+- Használjon rendszeresen géptisztító sót.
+- A szórókarok lyukait ellenőrizze havonta.
+- Csak teljesen teli géppel indítsa az Eco programot.

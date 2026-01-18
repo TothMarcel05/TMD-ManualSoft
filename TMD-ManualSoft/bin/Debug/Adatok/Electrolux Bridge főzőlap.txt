@@ -1,0 +1,10 @@
+﻿Eszköz: Electrolux Bridge főzőlap
+Helyiség: Konyha
+Nyelv: Magyar
+
+Leírás és hibajelzések:
+ÁLTALÁNOS ÚTMUTATÓ:
+- Ellenőrizze a tápellátást.
+- Olvassa el a PDF kézikönyvet a részletekért.
+- Garanciális hiba esetén keresse a szervizt.
+Tulajdonos: Tóth Marcel Dániel

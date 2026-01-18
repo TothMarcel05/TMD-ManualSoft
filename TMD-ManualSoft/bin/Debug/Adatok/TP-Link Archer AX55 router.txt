@@ -1,0 +1,10 @@
+﻿Eszköz: TP-Link Archer AX55 router
+Helyiség: Előszoba
+Nyelv: Angol
+
+Leírás és hibajelzések:
+ÁLTALÁNOS ÚTMUTATÓ:
+- Ellenőrizze a tápellátást.
+- Olvassa el a PDF kézikönyvet a részletekért.
+- Garanciális hiba esetén keresse a szervizt.
+Tulajdonos: Tóth Marcel Dániel

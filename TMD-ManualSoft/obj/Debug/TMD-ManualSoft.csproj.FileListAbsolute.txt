@@ -1,0 +1,10 @@
+C:\Users\marce\source\repos\TMD-ManualSoft\bin\Debug\TMD-ManualSoft.exe.config
+C:\Users\marce\source\repos\TMD-ManualSoft\bin\Debug\TMD-ManualSoft.exe
+C:\Users\marce\source\repos\TMD-ManualSoft\bin\Debug\TMD-ManualSoft.pdb
+C:\Users\marce\source\repos\TMD-ManualSoft\obj\Debug\TMD-ManualSoft.csproj.AssemblyReference.cache
+C:\Users\marce\source\repos\TMD-ManualSoft\obj\Debug\TMD_ManualSoft.Form1.resources
+C:\Users\marce\source\repos\TMD-ManualSoft\obj\Debug\TMD_ManualSoft.Properties.Resources.resources
+C:\Users\marce\source\repos\TMD-ManualSoft\obj\Debug\TMD-ManualSoft.csproj.GenerateResource.cache
+C:\Users\marce\source\repos\TMD-ManualSoft\obj\Debug\TMD-ManualSoft.csproj.CoreCompileInputs.cache
+C:\Users\marce\source\repos\TMD-ManualSoft\obj\Debug\TMD-ManualSoft.exe
+C:\Users\marce\source\repos\TMD-ManualSoft\obj\Debug\TMD-ManualSoft.pdb

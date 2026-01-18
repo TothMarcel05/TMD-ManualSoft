@@ -1,0 +1,13 @@
+﻿Eszköz: Daikin Sensira klíma
+Helyiség: Hálószoba
+Nyelv: Magyar
+
+Leírás és hibajelzések:
+HIBAKÓDOK (Távirányító 'Cancel' gombbal olvasható):
+U0: Hűtőközeg hiány (szivárgás gyanú).
+A6: Ventilátor motor túlterhelés.
+L5: Inverter hiba.
+FONTOS:
+- Szűrők tisztítása kéthetente javasolt!
+- Évi 2 szakszervizes karbantartás kötelező.
+- Ne takarja le a kültéri egységet.
